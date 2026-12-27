@@ -7,7 +7,18 @@
 <title>Knights of Laughter Awards | KOLAs 2027</title>
 <style>
 :root{--bg:#080808;--panel:#111;--panel2:#171717;--gold:#d4af37;--gold2:#f1d778;--white:#fff;--muted:#aaa;--line:#302817;--burgundy:#5b1728;--green:#1e8e5a;--red:#bd4545;--radius:16px;--shadow:0 18px 55px #0008}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.55}button,input,select,textarea{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}.gold{color:var(--gold)}.muted{color:var(--muted)}.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-size:.76rem;font-weight:800}.section{padding:76px 0}.section-head{max-width:720px;margin:0 auto 32px;text-align:center}.section-head h2{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:10px 0}.section-head p{color:var(--muted)}h1,h2,h3{line-height:1.15}h1{font-size:clamp(2.6rem,7vw,5.7rem);margin:16px 0}h2{font-size:2rem}h3{margin:0 0 8px}.btn{border:1px solid var(--gold);background:var(--gold);color:#090909;padding:12px 19px;border-radius:9px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--gold)}.btn.dark{background:#1c1c1c;color:white;border-color:#444}.btn.small{padding:8px 12px;font-size:.88rem}.btn.danger{background:#542020;border-color:#8f3333;color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.topbar{background:#050505;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--muted);padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.nav{position:sticky;top:0;z-index:20;background:#080808ed;backdrop-filter:blur(15px);border-bottom:1px solid #302817}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.06em}.brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:1.1rem;font-family:Georgia,serif}.brand small{display:block;color:var(--gold);font-size:.65rem;letter-spacing:.2em}.nav-links{display:flex;align-items:center;gap:21px;font-size:.9rem;color:#ddd}.nav-links a:hover{color:var(--gold)}.menu-btn{display:none;background:none;color:white;border:1px solid #555;border-radius:8px;padding:8px 11px}.hero{min-height:670px;display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#4b3914 0,#171108 33%,#080808 70%)}.hero:before,.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d4af3720;border-radius:50%;top:14%;left:-180px;box-shadow:0 0 0 35px #d4af3708,0 0 0 75px #d4af3705}.hero:after{left:auto;right:-190px;top:30%}.hero-content{position:relative;z-index:1;text-align:center;max-width:900px;margin:auto;padding:75px 0}.hero-logo{width:104px;height:104px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 22px;color:var(--gold);font-size:2.6rem;font-family:Georgia,serif;box-shadow:0 0 45px #d4af3728}.hero h1{font-family:Georgia,'Times New Roman',serif;letter-spacing:.025em;text-shadow:0 4px 25px #000}.hero h1 span{display:block;color:var(--gold)}.hero-sub{font-size:1.08rem;letter-spacing:.13em;text-transform:uppercase;color:#eee}.hero-date{display:inline-block;margin:23px 0;padding:10px 20px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);color:var(--gold);font-weight:900;letter-spacing:.18em}.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.hero-note{color:#aaa;font-size:.88rem;margin-top:22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-38px;position:relative;z-index:2}.stat{background:#13110d;border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--shadow)}.stat strong{display:block;font-size:1.8rem;color:var(--gold)}.stat span{font-size:.83rem;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#171717,#101010);border:1px solid #302817;border-radius:var(--radius);padding:22px;box-shadow:0 8px 25px #0003}.card p{color:var(--muted);margin:8px 0 0}.card-icon{width:43px;height:43px;border-radius:12px;background:#d4af3718;border:1px solid #d4af3745;color:var(--gold);display:grid;place-items:center;font-size:1.2rem;margin-bottom:16px}.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.category{background:#121212;border:1px solid #302817;border-radius:14px;padding:20px;display:flex;gap:14px;min-height:165px}.number{color:var(--gold);font-family:Georgia,serif;font-size:1.5rem}.category p{color:var(--muted);font-size:.9rem;margin:7px 0 0}.category .tag{font-size:.68rem;color:var(--gold);text-transform:uppercase;letter-spacing:.1em}.special{border-color:#806624;background:linear-gradient(135deg,#211b0c,#111)}.fan-banner{background:linear-gradient(110deg,#24100f,#17110a 60%,#251d0b);border:1px solid #76531c;border-radius:20px;padding:34px;display:grid;grid-template-columns:1.4fr .6fr;align-items:center;gap:20px}.fan-banner h3{font-family:Georgia,serif;font-size:2rem;color:var(--gold)}.fan-stamp{border:2px solid var(--gold);border-radius:50%;width:150px;height:150px;display:grid;place-items:center;text-align:center;margin:auto;color:var(--gold);font-family:Georgia,serif;font-size:1.1rem;transform:rotate(-9deg)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:2px solid var(--gold);padding:18px;background:#111;border-radius:0 0 12px 12px}.step b{font-size:1.3rem;color:var(--gold)}.step p{font-size:.9rem;color:var(--muted)}.vote-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px}.vote-weight{background:#111;border:1px solid var(--line);padding:22px;border-radius:14px}.bar{height:12px;background:#333;border-radius:20px;overflow:hidden;margin-top:10px}.bar span{display:block;height:100%;background:var(--gold)}.bar.green span{background:#279b69}.callout{border-left:3px solid var(--gold);padding:15px 18px;background:#17140d;color:#ddd;border-radius:0 10px 10px 0}.cta-band{background:linear-gradient(110deg,#d4af37,#f0d77b);color:#090909;padding:42px;border-radius:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta-band p{margin:5px 0 0;color:#3e3214}.cta-band .btn{background:#080808;color:var(--gold);border-color:#080808}.footer{background:#050505;border-top:1px solid var(--line);padding:45px 0 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}.footer p,.footer a{color:var(--muted);font-size:.9rem}.footer a{display:block;margin:7px 0}.copyright{border-top:1px solid #222;margin-top:30px;padding-top:18px;color:#777;font-size:.8rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.55}button,input,select,textarea{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}.gold{color:var(--gold)}.muted{color:var(--muted)}.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-size:.76rem;font-weight:800}.section{padding:76px 0}.section-head{max-width:720px;margin:0 auto 32px;text-align:center}.section-head h2{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:10px 0}.section-head p{color:var(--muted)}h1,h2,h3{line-height:1.15}h1{font-size:clamp(2.6rem,7vw,5.7rem);margin:16px 0}h2{font-size:2rem}h3{margin:0 0 8px}.btn{border:1px solid var(--gold);background:var(--gold);color:#090909;padding:12px 19px;border-radius:9px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--gold)}.btn.dark{background:#1c1c1c;color:white;border-color:#444}.btn.small{padding:8px 12px;font-size:.88rem}.btn.danger{background:#542020;border-color:#8f3333;color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.topbar{background:#050505;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--muted);padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.nav{position:sticky;top:0;z-index:20;background:#080808ed;backdrop-filter:blur(15px);border-bottom:1px solid #302817}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.06em}.brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:1.1rem;font-family:Georgia,serif}.brand small{display:block;color:var(--gold);font-size:.65rem;letter-spacing:.2em}.nav-links{display:flex;align-items:center;gap:21px;font-size:.9rem;color:#ddd}.nav-links a:hover{color:var(--gold)}.menu-btn{display:none;background:none;color:white;border:1px solid #555;border-radius:8px;padding:8px 11px}.hero{min-height:670px;display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#4b3914 0,#171108 33%,#080808 70%)}.hero:before,.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d4af3720;border-radius:50%;top:14%;left:-180px;box-shadow:0 0 0 35px #d4af3708,0 0 0 75px #d4af3705}.hero:after{left:auto;right:-190px;top:30%}
+/* Background image placeholder for the hero.
+   Replace the URL below with your image (e.g. "images/hero.jpg" or a full https:// link). */
+.hero-bg{
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(rgba(8,8,8,.6),rgba(8,8,8,.85)),
+    url('https://i.postimg.cc/T2pkFQw0/kola.jpg') center/cover no-repeat;
+  z-index:0;
+}
+.hero-content{position:relative;z-index:1;text-align:center;max-width:900px;margin:auto;padding:75px 0}.hero-logo{width:104px;height:104px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 22px;color:var(--gold);font-size:2.6rem;font-family:Georgia,serif;box-shadow:0 0 45px #d4af3728}.hero h1{font-family:Georgia,'Times New Roman',serif;letter-spacing:.025em;text-shadow:0 4px 25px #000}.hero h1 span{display:block;color:var(--gold)}.hero-sub{font-size:1.08rem;letter-spacing:.13em;text-transform:uppercase;color:#eee}.hero-date{display:inline-block;margin:23px 0;padding:10px 20px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);color:var(--gold);font-weight:900;letter-spacing:.18em}.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.hero-note{color:#aaa;font-size:.88rem;margin-top:22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-38px;position:relative;z-index:2}.stat{background:#13110d;border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--shadow)}.stat strong{display:block;font-size:1.8rem;color:var(--gold)}.stat span{font-size:.83rem;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#171717,#101010);border:1px solid #302817;border-radius:var(--radius);padding:22px;box-shadow:0 8px 25px #0003}.card p{color:var(--muted);margin:8px 0 0}.card-icon{width:43px;height:43px;border-radius:12px;background:#d4af3718;border:1px solid #d4af3745;color:var(--gold);display:grid;place-items:center;font-size:1.2rem;margin-bottom:16px}.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.category{background:#121212;border:1px solid #302817;border-radius:14px;padding:20px;display:flex;gap:14px;min-height:165px}.number{color:var(--gold);font-family:Georgia,serif;font-size:1.5rem}.category p{color:var(--muted);font-size:.9rem;margin:7px 0 0}.category .tag{font-size:.68rem;color:var(--gold);text-transform:uppercase;letter-spacing:.1em}.special{border-color:#806624;background:linear-gradient(135deg,#211b0c,#111)}.fan-banner{background:linear-gradient(110deg,#24100f,#17110a 60%,#251d0b);border:1px solid #76531c;border-radius:20px;padding:34px;display:grid;grid-template-columns:1.4fr .6fr;align-items:center;gap:20px}.fan-banner h3{font-family:Georgia,serif;font-size:2rem;color:var(--gold)}.fan-stamp{border:2px solid var(--gold);border-radius:50%;width:150px;height:150px;display:grid;place-items:center;text-align:center;margin:auto;color:var(--gold);font-family:Georgia,serif;font-size:1.1rem;transform:rotate(-9deg)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:2px solid var(--gold);padding:18px;background:#111;border-radius:0 0 12px 12px}.step b{font-size:1.3rem;color:var(--gold)}.step p{font-size:.9rem;color:var(--muted)}.vote-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px}.vote-weight{background:#111;border:1px solid var(--line);padding:22px;border-radius:14px}.bar{height:12px;background:#333;border-radius:20px;overflow:hidden;margin-top:10px}.bar span{display:block;height:100%;background:var(--gold)}.bar.green span{background:#279b69}.callout{border-left:3px solid var(--gold);padding:15px 18px;background:#17140d;color:#ddd;border-radius:0 10px 10px 0}.cta-band{background:linear-gradient(110deg,#d4af37,#f0d77b);color:#090909;padding:42px;border-radius:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta-band p{margin:5px 0 0;color:#3e3214}.cta-band .btn{background:#080808;color:var(--gold);border-color:#080808}.footer{background:#050505;border-top:1px solid var(--line);padding:45px 0 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}.footer p,.footer a{color:var(--muted);font-size:.9rem}.footer a{display:block;margin:7px 0}.copyright{border-top:1px solid #222;margin-top:30px;padding-top:18px;color:#777;font-size:.8rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .panel-section{display:none;padding:60px 0;min-height:60vh}.panel-section.active{display:block}.page-title{margin-bottom:25px}.page-title h2{margin:8px 0}.form-wrap{max-width:850px;margin:auto;background:#121212;border:1px solid var(--line);border-radius:18px;padding:28px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.86rem;color:#ddd;font-weight:700}.field input,.field select,.field textarea{width:100%;background:#080808;color:#fff;border:1px solid #49402b;border-radius:9px;padding:12px 13px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d4af3715}.field textarea{min-height:100px;resize:vertical}.help{font-size:.78rem;color:#999}.form-actions{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}.notice{padding:13px 15px;border-radius:9px;background:#1b180f;border:1px solid #5b4920;color:#e9d89e;font-size:.88rem;margin:15px 0}.notice.error{background:#281414;border-color:#713232;color:#ffbaba}.notice.success{background:#10251b;border-color:#286847;color:#b9f2d0}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tab{background:#151515;border:1px solid #4b4028;color:#ddd;padding:9px 14px;border-radius:9px}.tab.active{background:var(--gold);color:#090909;border-color:var(--gold);font-weight:800}.nominee-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.nominee{background:#121212;border:1px solid var(--line);border-radius:14px;overflow:hidden}.nominee-top{height:115px;background:radial-gradient(circle at 50%,#574318,#17120a 70%);display:grid;place-items:center;color:var(--gold);font-size:2.3rem}.nominee-body{padding:17px}.nominee-body p{color:var(--muted);font-size:.87rem}.vote-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:13px}.empty{padding:35px;text-align:center;border:1px dashed #51452b;border-radius:14px;color:var(--muted)}.admin-shell{display:grid;grid-template-columns:220px 1fr;gap:20px}.admin-side{background:#111;border:1px solid var(--line);border-radius:14px;padding:15px;height:max-content}.admin-side button{width:100%;text-align:left;background:transparent;color:#ddd;border:0;padding:11px;border-radius:8px}.admin-side button.active,.admin-side button:hover{background:#2a220f;color:var(--gold)}.admin-main{min-width:0}.admin-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}.admin-stat{background:#131313;border:1px solid var(--line);padding:16px;border-radius:12px}.admin-stat strong{display:block;font-size:1.6rem;color:var(--gold)}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;margin-top:15px}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:12px 13px;border-bottom:1px solid #29251c;font-size:.86rem}th{color:var(--gold);background:#17140d}td{color:#ddd}tr:last-child td{border-bottom:0}.pill{display:inline-block;padding:4px 8px;border-radius:30px;background:#2c2512;color:var(--gold);font-size:.72rem}.pill.ok{background:#123322;color:#8de0b3}.pill.no{background:#351919;color:#ffb1b1}.inline-actions{display:flex;gap:6px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:60;padding:20px}.modal.open{display:flex}.modal-box{width:min(480px,100%);background:#151515;border:1px solid var(--gold);border-radius:16px;padding:25px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:none;border:0;color:#fff;font-size:1.5rem}.toast{position:fixed;right:20px;bottom:20px;z-index:80;background:#171717;border:1px solid var(--gold);color:#fff;padding:14px 18px;border-radius:10px;box-shadow:var(--shadow);display:none;max-width:340px}.toast.show{display:block}.hidden{display:none!important}
 @media(max-width:900px){.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#090909;border-bottom:1px solid var(--line);padding:18px 4%;flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.menu-btn{display:block}.cards,.category-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.nominee-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.section{padding:55px 0}.hero{min-height:590px}.hero-content{padding:55px 0}.stats{grid-template-columns:1fr;margin-top:15px}.cards,.category-grid,.steps,.nominee-grid,.vote-layout,.form-grid,.footer-grid{grid-template-columns:1fr}.fan-banner{grid-template-columns:1fr}.fan-stamp{width:115px;height:115px}.cta-band{display:block}.cta-band .btn{margin-top:15px}.admin-shell{grid-template-columns:1fr}.admin-side{display:flex;overflow:auto;gap:5px}.admin-side button{white-space:nowrap;width:auto}.admin-stats{grid-template-columns:repeat(2,1fr)}.form-wrap{padding:19px}.field.full{grid-column:auto}}
@@ -16,15 +27,15 @@
 <body>
 <div class="topbar"><div class="container"><span>INAUGURAL EDITION · 30 APRIL 2027</span><span>Celebrating the Art of Making People Laugh</span></div></div>
 <header class="nav"><div class="container nav-inner">
-<a class="brand" href="#home" onclick="showPage('home')"><span class="brand-mark">K</span><span>KNIGHTS OF LAUGHTER<small>AWARDS · KOLAs 2027</small></span></a>
+<a class="brand" href="/"><span class="brand-mark">K</span><span>KNIGHTS OF LAUGHTER<small>AWARDS · KOLAs 2027</small></span></a>
 <button class="menu-btn" onclick="toggleMenu()">☰</button>
 <nav class="nav-links" id="navLinks">
-<a href="#about" onclick="showPage('home')">About</a><a href="#categories" onclick="showPage('home')">Categories</a><a href="#process" onclick="showPage('home')">How it works</a><a href="#" onclick="showPage('register')">Register</a><a href="#" onclick="showPage('nominate')">Nominate</a><a href="#" onclick="showPage('nominees')">Nominees</a><a href="#" onclick="showPage('vote')">Vote</a><a class="btn small" href="#" onclick="showPage('vote')">Cast your vote</a>
+<a href="/about">About</a><a href="/categories">Categories</a><a href="/how-it-works">How it works</a><a href="/register">Register</a><a href="/nominate">Nominate</a><a href="/nominees">Nominees</a><a href="/vote">Vote</a><a class="btn small" href="/vote">Cast your vote</a>
 </nav></div></header>
 
 <main>
 <section id="homePage">
-<section class="hero" id="home"><div class="container hero-content">
+<section class="hero" id="home"><div class="hero-bg"></div><div class="container hero-content">
 <div class="hero-logo">K</div><div class="eyebrow">The inaugural edition</div>
 <h1>KNIGHTS OF <span>LAUGHTER AWARDS</span></h1>
 <div class="hero-sub">Celebrating the Art of Making People Laugh</div>
@@ -97,7 +108,7 @@
 </div></div></div>
 </div></section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="#home"><span class="brand-mark">K</span><span>KNIGHTS OF LAUGHTER<small>AWARDS · KOLAs 2027</small></span></a><p style="max-width:380px">Celebrating the comedians, creators, supporters and fans who make laughter matter.</p></div><div><h3 class="gold">Explore</h3><a href="#about">About the Awards</a><a href="#categories">Award Categories</a><a href="#" onclick="showPage('nominees')">Nominees</a><a href="#" onclick="showPage('vote')">Voting</a></div><div><h3 class="gold">Participate</h3><a href="#" onclick="showPage('register')">Comedian Registration</a><a href="#" onclick="showPage('nominate')">Nominate a Comedian</a><a href="#" onclick="showPage('fan')">Fan of the Year</a><a href="#" onclick="showPage('admin')">Administration</a></div></div><div class="copyright"><span>© 2027 Knights of Laughter Awards. All rights reserved.</span><span>Inaugural Edition · 30 April 2027</span></div></div></footer>
+<footer class="footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="/"><span class="brand-mark">K</span><span>KNIGHTS OF LAUGHTER<small>AWARDS · KOLAs 2027</small></span></a><p style="max-width:380px">Celebrating the comedians, creators, supporters and fans who make laughter matter.</p></div><div><h3 class="gold">Explore</h3><a href="/about">About the Awards</a><a href="/categories">Award Categories</a><a href="/nominees">Nominees</a><a href="/vote">Voting</a></div><div><h3 class="gold">Participate</h3><a href="/register">Comedian Registration</a><a href="/nominate">Nominate a Comedian</a><a href="/fan-of-the-year">Fan of the Year</a><a href="/admin">Administration</a></div></div><div class="copyright"><span>© 2027 Knights of Laughter Awards. All rights reserved.</span><span>Inaugural Edition · 30 April 2027</span></div></div></footer>
 
 <div class="modal" id="loginModal"><div class="modal-box"><div class="modal-head"><h3>Account verification</h3><button class="close" onclick="closeModal()">×</button></div><p class="muted">This demo uses email-based duplicate-vote checks. A production platform must verify voters securely.</p><button class="btn" onclick="closeModal()">Continue</button></div></div>
 <div class="toast" id="toast"></div>
@@ -124,7 +135,87 @@ function save(){localStorage.setItem(KEY,JSON.stringify(data))}
 function uid(){return 'K'+Date.now().toString(36)+Math.random().toString(36).slice(2,7).toUpperCase()}
 function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3200)}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function showPage(name){document.getElementById('homePage').style.display=name==='home'?'block':'none';document.querySelectorAll('.panel-section').forEach(x=>x.classList.remove('active'));if(name!=='home'){let el=document.getElementById(name+'Page');if(el)el.classList.add('active')}if(name==='nominees')renderNominees();if(name==='vote')renderVote();if(name==='admin'){document.getElementById('adminLogin').classList.remove('hidden');document.getElementById('adminDashboard').classList.add('hidden')}document.getElementById('navLinks').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});return false}
+
+/* ---------- Routing: real paths via the History API ---------- */
+const PAGES = {
+  home: '/',
+  register: '/register',
+  nominate: '/nominate',
+  fan: '/fan-of-the-year',
+  nominees: '/nominees',
+  vote: '/vote',
+  admin: '/admin'
+};
+const SECTIONS = {
+  about: '/about',
+  categories: '/categories',
+  process: '/how-it-works'
+};
+const TITLES = {
+  home: 'Knights of Laughter Awards | KOLAs 2027',
+  register: 'Register as a Comedian | KOLAs 2027',
+  nominate: 'Nominate a Comedian | KOLAs 2027',
+  fan: 'Comedy Fan of the Year | KOLAs 2027',
+  nominees: 'Meet the Nominees | KOLAs 2027',
+  vote: 'Vote | KOLAs 2027',
+  admin: 'Administration | KOLAs 2027'
+};
+
+function normalisePath(){
+  return location.pathname.replace(/\/+$/,'') || '/';
+}
+
+function render(){
+  let path = normalisePath();
+  const known = [...Object.values(PAGES), ...Object.values(SECTIONS)];
+  if(!known.includes(path)){
+    history.replaceState({}, '', '/');
+    path = '/';
+  }
+  const page = Object.keys(PAGES).find(k => PAGES[k] === path) || 'home';
+  const section = Object.keys(SECTIONS).find(k => SECTIONS[k] === path);
+
+  document.getElementById('homePage').style.display = page === 'home' ? 'block' : 'none';
+  document.querySelectorAll('.panel-section').forEach(x => x.classList.remove('active'));
+  if(page !== 'home') document.getElementById(page + 'Page').classList.add('active');
+
+  if(page === 'nominees') renderNominees();
+  if(page === 'vote') renderVote();
+  if(page === 'admin'){
+    document.getElementById('adminLogin').classList.remove('hidden');
+    document.getElementById('adminDashboard').classList.add('hidden');
+  }
+
+  document.title = TITLES[page];
+  document.getElementById('navLinks').classList.remove('open');
+
+  if(section){
+    document.getElementById(section).scrollIntoView({behavior:'smooth'});
+  }else{
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+}
+
+function navigate(path){
+  if(normalisePath() !== path) history.pushState({}, '', path);
+  render();
+}
+
+function showPage(name){
+  navigate(PAGES[name] || '/');
+  return false;
+}
+
+// Any internal link (href starting with "/") becomes a client-side navigation
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="/"]');
+  if(!a) return;
+  e.preventDefault();
+  navigate(a.getAttribute('href'));
+});
+
+window.addEventListener('popstate', render);
+
 function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
 function categoryOptions(el,includeAll=false){el.innerHTML=(includeAll?'<option value="All">All categories</option>':'')+CATEGORIES.map((c,i)=>`<option value="${esc(c.name)}">${i+1}. ${esc(c.name)}</option>`).join('')}
 function renderCategories(){document.getElementById('homeCategories').innerHTML=CATEGORIES.map((c,i)=>`<article class="category ${c.special?'special':''}"><div class="number">${String(i+1).padStart(2,'0')}</div><div><div class="tag">${esc(c.group)}</div><h3>${esc(c.name)}</h3><p>${esc(c.desc)}</p></div></article>`).join('');categoryOptions(document.getElementById('regCategory'));categoryOptions(document.getElementById('nomCategory'));categoryOptions(document.getElementById('voteCategory'))}
@@ -163,6 +254,7 @@ function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'app
 function resetData(){if(!confirm('This will permanently delete all local KOLAs data in this browser. Continue?'))return;data=JSON.parse(JSON.stringify(DEFAULT));save();renderAdmin();toast('Local prototype data reset')}
 function closeModal(){document.getElementById('loginModal').classList.remove('open')}
 renderCategories();
+render();
 </script>
 </body>
 </html>
